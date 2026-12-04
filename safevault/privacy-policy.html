@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f1e8">
+  <meta name="description" content="Privacy Policy for SafeVault by Ordinary Labs. Learn how local vault data, optional sync, and advertising are handled.">
+  <title>Privacy Policy — SafeVault | Ordinary Labs</title>
+  <style>
+    :root{--paper:#f4f1e8;--card:#fffdf8;--ink:#202b27;--muted:#68736b;--green:#425d4c;--green-light:#e8eee9;--line:#ddd9ce;--rust:#a65c43;--accent:#2e473b}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+    a{color:var(--green);text-decoration:underline;text-underline-offset:3px}a:hover{color:var(--accent)}
+    .wrap{width:min(860px,calc(100% - 40px));margin:auto}
+    header{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);font-weight:700;font-size:17px}
+    .mark{width:32px;height:32px;display:grid;place-items:center;border-radius:50%;background:var(--green);color:#fff;font:20px Georgia,serif}
+    nav{display:flex;gap:20px;font-size:14px}nav a,footer a{text-decoration:none}
+    .content{padding:48px 0 72px}
+    h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:500;letter-spacing:-.025em;color:var(--ink)}
+    h1{font-size:clamp(34px,5.5vw,48px);line-height:1.12;margin:12px 0 6px}
+    h2{font-size:25px;margin:38px 0 12px;padding-top:14px;border-top:1px solid var(--line)}
+    h3{font-size:19px;margin:22px 0 8px}
+    .date{color:var(--muted);font-size:14px;margin-bottom:4px}.muted{color:var(--muted);font-size:16px;line-height:1.6}
+    .callout{padding:20px 22px;border-left:4px solid var(--green);background:var(--card);border-radius:0 12px 12px 0;margin:28px 0 36px;box-shadow:0 1px 3px rgba(0,0,0,.03)}
+    .callout strong{color:var(--ink)}.content li{margin:8px 0}.content ul{padding-left:22px}
+    .table-box{overflow-x:auto;margin:24px 0;background:var(--card);border:1px solid var(--line);border-radius:12px}
+    table{width:100%;border-collapse:collapse;font-size:14px;text-align:left}th,td{padding:12px 16px;border-bottom:1px solid var(--line)}th{background:var(--green-light);color:var(--accent);font-weight:600}tr:last-child td{border-bottom:none}
+    code{background:#ece9df;border-radius:4px;padding:2px 5px;font-size:.92em}
+    footer{padding:24px 0 36px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}.foot{display:flex;justify-content:space-between;gap:18px;align-items:center}footer nav{display:flex;gap:18px}
+    @media(max-width:600px){.foot{flex-direction:column;align-items:flex-start}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="/" aria-label="Ordinary Labs home"><span class="mark" aria-hidden="true">o</span>Ordinary Labs</a>
+      <nav aria-label="Main navigation"><a href="/">All apps</a><a href="/safevault/privacy-policy.html">SafeVault</a></nav>
+    </header>
+
+    <main class="content">
+      <p class="date">Effective Date: December 4, 2026 · Version 1.0</p>
+      <h1>Privacy Policy for SafeVault</h1>
+      <p class="muted">This Privacy Policy explains how <strong>SafeVault</strong> (Package: <code>com.ordinarylabs.safevault</code>), a password manager, 2FA authenticator, and Universal Clipboard companion developed by <strong>Ordinary Labs</strong> ("we", "our", or "us"), handles information when you use the app.</p>
+
+      <div class="callout"><strong>Privacy in Brief:</strong><ul style="margin:8px 0 0;padding-left:20px">
+        <li><strong>No developer account or vault servers:</strong> Your Master Password, recovery kit, passwords, 2FA secrets, and vault notes are not accessible to Ordinary Labs.</li>
+        <li><strong>Encrypted on your device:</strong> Vault data is encrypted locally. Automatic Android backup is disabled.</li>
+        <li><strong>Optional connections:</strong> You choose whether to use WebDAV/NAS sync, local network clipboard pairing, or a cloud storage provider through Android's file picker.</li>
+        <li><strong>Advertising:</strong> The app includes a Google AdMob banner. Its SDK may process device identifiers and ad diagnostics as described below.</li>
+      </ul></div>
+
+      <h2>1. Developer and Contact Information</h2>
+      <ul>
+        <li><strong>Developer / Publisher:</strong> Ordinary Labs</li>
+        <li><strong>Support Email:</strong> <a href="mailto:hello.ordinarylabs@gmail.com">hello.ordinarylabs@gmail.com</a></li>
+        <li><strong>Website:</strong> <a href="https://helloordinarylabs.github.io" target="_blank" rel="noopener">https://helloordinarylabs.github.io</a></li>
+        <li><strong>App Package:</strong> <code>com.ordinarylabs.safevault</code></li>
+      </ul>
+
+      <h2>2. Vault Information and Local Encryption</h2>
+      <p>SafeVault stores the information you add to your vault locally on your device. The local vault database is encrypted using AES-256-GCM, with keys derived using PBKDF2WithHmacSHA256.</p>
+      <ul>
+        <li><strong>Master Password and recovery kit:</strong> You create and keep these on your device. Ordinary Labs cannot access or remotely reset them.</li>
+        <li><strong>Vault contents:</strong> Saved passwords, 2FA secrets, notes, and other vault entries are not collected or transmitted to Ordinary Labs.</li>
+        <li><strong>Android backup:</strong> Automatic Android app-data backup is disabled (<code>android:allowBackup="false"</code>).</li>
+        <li><strong>Financial notes:</strong> You may save card or bank reference details in your encrypted vault. SafeVault does not connect to banks or process payments.</li>
+      </ul>
+
+      <h2>3. App Permissions and Features</h2>
+      <p>SafeVault requests permissions for the following functions:</p>
+      <ul>
+        <li><strong>Camera (<code>CAMERA</code>):</strong> Scans QR codes when you add a 2FA account or pair your own desktop computer. SafeVault does not store or upload camera images or video.</li>
+        <li><strong>Biometrics (<code>USE_BIOMETRIC</code> / <code>USE_FINGERPRINT</code>):</strong> Uses Android BiometricPrompt and Android Keystore to unlock your local vault or authorize a local password reset. The app does not read or store fingerprint or face data.</li>
+        <li><strong>Android Autofill Service (<code>BIND_AUTOFILL_SERVICE</code>):</strong> If you enable it in Android Settings, app package names or browser domains are read on-device to suggest matching logins from your unlocked vault.</li>
+        <li><strong>Network and Wi-Fi:</strong> Internet and network permissions support AdMob, optional sync connections you configure, local Wi-Fi clipboard pairing, and cloud storage you select with Android's system file picker.</li>
+      </ul>
+
+      <h2>4. Optional Sync, Pairing, and Exports</h2>
+      <p>These features are optional and initiated by you:</p>
+      <ul>
+        <li><strong>Cloud storage or folders:</strong> Through Android's file picker, you can choose a location such as Google Drive, OneDrive, Dropbox, or device storage for an encrypted <code>.svault</code> file. The storage provider's own privacy policy applies to files it stores.</li>
+        <li><strong>WebDAV or self-hosted NAS:</strong> If configured, SafeVault connects directly from your device to the server URL and credentials you provide. Ordinary Labs servers are not involved.</li>
+        <li><strong>Universal Clipboard:</strong> If you pair your own devices over Wi-Fi, clipboard data is encrypted between the paired devices using AES-256-GCM.</li>
+        <li><strong>Manual import and export:</strong> Encrypted <code>.svault</code> backups use the backup password you choose. If you export plain JSON or CSV, those files are not encrypted by SafeVault; protect them where you save them.</li>
+      </ul>
+
+      <h2>5. Advertising and Third-Party SDKs</h2>
+      <p>SafeVault displays banner advertisements provided by Google AdMob (Google Mobile Ads SDK). SafeVault does not share vault entries with AdMob. The SDK may process the following data for advertising, analytics, and fraud prevention:</p>
+      <ul>
+        <li>Device or other identifiers, including Android Advertising ID (<code>AD_ID</code>)</li>
+        <li>Approximate location inferred from your IP address</li>
+        <li>Ad interactions, such as impressions, views, and clicks</li>
+        <li>Crash logs, diagnostics, and SDK performance information</li>
+      </ul>
+      <p>Google's data practices are described in the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use its services</a>. You can reset or delete your Advertising ID or opt out of personalized ads in Android Settings under Google/Privacy → Ads.</p>
+
+      <h2>6. Data Retention and Deletion</h2>
+      <ul>
+        <li><strong>Vault data:</strong> You can delete entries, empty Trash, clear app data in Android Settings, or uninstall SafeVault to remove local data. Ordinary Labs does not operate accounts or servers that store your vault data.</li>
+        <li><strong>Synced or exported files:</strong> You control files saved to storage or servers you choose and can delete them through those services.</li>
+        <li><strong>Advertising telemetry:</strong> Google handles retention under its own data retention policies.</li>
+      </ul>
+
+      <h2>7. Children's Privacy</h2>
+      <p>SafeVault is intended for users 18 years of age and older and is not directed to children under 13 (or the minimum age required by local law). We do not knowingly collect personal information from children.</p>
+
+      <h2>8. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy to reflect app changes or legal requirements. The current version will be posted at this address with its effective date.</p>
+
+      <h2>9. Contact Us</h2>
+      <p>For questions about this Privacy Policy or SafeVault's privacy practices, contact <strong>Ordinary Labs</strong> at <a href="mailto:hello.ordinarylabs@gmail.com">hello.ordinarylabs@gmail.com</a>.</p>
+    </main>
+
+    <footer><div class="foot"><span>© 2026 Ordinary Labs</span><nav aria-label="Privacy policies"><a href="/">All apps</a><a href="/privacy-policy.html">Fresh Note</a><a href="/pantry-helper/privacy-policy.html">Pantry Helper</a></nav></div></footer>
+  </div>
+</body>
+</html>
