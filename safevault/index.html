@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f1e8">
+  <meta name="description" content="SafeVault is a private Android password manager with encrypted storage, two-factor authentication, password tools, and optional sync.">
+  <title>SafeVault — Private password manager | Ordinary Labs</title>
+  <style>
+    :root{--paper:#f4f1e8;--card:#fffdf8;--ink:#202b27;--muted:#68736b;--green:#425d4c;--green-light:#e8eee9;--line:#ddd9ce;--rust:#a65c43;--accent:#2e473b}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+    a{color:inherit}.wrap{width:min(980px,calc(100% - 40px));margin:auto}
+    header{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:700}.mark{width:32px;height:32px;display:grid;place-items:center;border-radius:50%;background:var(--green);color:#fff;font:20px Georgia,serif}
+    nav{display:flex;gap:20px;color:var(--muted);font-size:14px}nav a,footer a{text-decoration:none}a:hover{color:var(--rust)}
+    .hero{display:grid;grid-template-columns:minmax(0,1fr) 250px;align-items:center;gap:40px;padding:76px 0 58px}
+    .eyebrow{color:var(--rust);font-size:12px;font-weight:750;letter-spacing:.14em;text-transform:uppercase}
+    h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:500;letter-spacing:-.04em}
+    h1{max-width:700px;font-size:clamp(42px,6vw,66px);line-height:1.05;margin:14px 0}
+    .lead{max-width:700px;font-size:19px;color:var(--muted);margin:0}
+    .hero-links{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin-top:24px}
+    .button{display:inline-flex;min-height:46px;align-items:center;padding:0 18px;border-radius:7px;background:var(--green);color:white;text-decoration:none;font-size:14px;font-weight:650}.button:hover{background:#304637;color:white}.text-link{color:var(--green);font-size:14px;font-weight:650;text-decoration:none}
+    .vault-art{display:grid;place-items:center;min-height:230px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#e8eee9,#d7e1d8);overflow:hidden;position:relative}
+    .vault-art:before,.vault-art:after{content:"";position:absolute;border:1px solid rgba(46,71,59,.11);border-radius:50%;width:270px;height:270px}.vault-art:after{width:200px;height:200px}
+    .vault-mark{position:relative;z-index:1;width:116px;height:116px;border-radius:50%;display:grid;place-items:center;background:#304b3b;box-shadow:0 12px 28px rgba(32,43,39,.22)}
+    .vault-mark svg{width:62px;height:62px;fill:none;stroke:#f4f1e8;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+    .section{padding:34px 0 58px;border-top:1px solid var(--line)}
+    h2{font-size:36px;margin:0 0 20px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    .card{padding:22px;border:1px solid var(--line);border-radius:9px;background:var(--card);min-height:154px}
+    .card h3{font-size:23px;margin:0 0 8px}.card p{color:var(--muted);font-size:14px;margin:0}
+    .privacy{padding:24px;border-radius:10px;background:var(--green-light)}.privacy p{color:var(--muted);margin:5px 0 12px}.privacy a{color:var(--green);font-weight:700;text-decoration:none}
+    footer{padding:22px 0 32px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}.foot{display:flex;justify-content:space-between;gap:18px;align-items:center}footer nav{display:flex;gap:18px}
+    @media(max-width:700px){.hero{grid-template-columns:1fr;padding:58px 0 42px;gap:28px}.vault-art{min-height:180px}.vault-mark{width:96px;height:96px}.grid{grid-template-columns:1fr}.foot{flex-direction:column;align-items:flex-start}}
+  </style>
+</head>
+<body><div class="wrap">
+  <header><a class="brand" href="/" aria-label="Ordinary Labs home"><span class="mark" aria-hidden="true">o</span>Ordinary Labs</a><nav aria-label="Main navigation"><a href="/">All apps</a><a href="/safevault/privacy-policy.html">Privacy</a></nav></header>
+  <main>
+    <section class="hero">
+      <div><p class="eyebrow">Private by design</p><h1>Your digital essentials, kept in one private vault.</h1><p class="lead">SafeVault brings passwords, two-factor codes, and useful security tools together in an encrypted vault you control.</p><div class="hero-links"><a class="button" href="/safevault/privacy-policy.html">Read SafeVault’s Privacy Policy</a></div></div>
+      <div class="vault-art" role="img" aria-label="Illustration of a secure vault"><div class="vault-mark"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M20 28v-7a12 12 0 0 1 24 0v7"/><rect x="15" y="28" width="34" height="26" rx="5"/><circle cx="32" cy="40" r="4"/><path d="M32 44v4"/></svg></div></div>
+    </section>
+    <section class="section"><h2>Keep the essentials close</h2><div class="grid">
+      <article class="card"><h3>A vault you control</h3><p>Your vault is encrypted on your device. No Ordinary Labs account is required, and your Master Password and recovery kit stay with you.</p></article>
+      <article class="card"><h3>Logins ready when needed</h3><p>Keep login details, payment references, secure notes, and other records together. Search, favorite, and organize entries with customizable card types.</p></article>
+      <article class="card"><h3>Two-factor codes built in</h3><p>Generate time-based one-time passcodes and add accounts by scanning their QR codes from inside the app.</p></article>
+      <article class="card"><h3>Practical security tools</h3><p>Create passwords, passphrases, or PINs, then run an offline health check for weak, reused, or outdated passwords.</p></article>
+      <article class="card"><h3>Unlock and fill securely</h3><p>Use Android biometrics and the system Autofill service when you choose to enable them. Clipboard contents can be set to clear automatically.</p></article>
+      <article class="card"><h3>Back up on your terms</h3><p>Create encrypted vault backups or choose an optional sync destination, including a local folder, cloud file, or WebDAV server.</p></article>
+    </div></section>
+    <section class="section"><div class="privacy"><h2>Private until you choose otherwise</h2><p>Ordinary Labs does not receive your vault contents. If you turn on sync, use the Universal Clipboard, or export data, SafeVault sends it only to the destination you select. The app includes a Google AdMob banner; read the policy for details about advertising data.</p><a href="/safevault/privacy-policy.html">SafeVault privacy policy&nbsp; ↗</a></div></section>
+  </main>
+  <footer><div class="foot"><span>© 2026 Ordinary Labs</span><nav aria-label="Footer"><a href="/">All apps</a><a href="/safevault/privacy-policy.html">Privacy Policy</a><a href="mailto:hello.ordinarylabs@gmail.com">Contact</a></nav></div></footer>
+</div></body></html>
