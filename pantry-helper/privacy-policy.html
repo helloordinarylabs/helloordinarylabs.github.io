@@ -48,15 +48,13 @@
       font-weight: 700;
       font-size: 17px;
     }
-    .mark {
-      width: 32px;
-      height: 32px;
-      display: grid;
-      place-items: center;
-      border-radius: 50%;
-      background: var(--green);
-      color: #fff;
-      font: 20px Georgia, serif;
+    .brand-logo {
+      width: 36px;
+      height: 36px;
+      display: block;
+      flex: none;
+      object-fit: cover;
+      border-radius: 6px;
     }
     nav { display: flex; gap: 20px; font-size: 14px; }
     nav a, footer a { text-decoration: none; }
@@ -149,7 +147,7 @@
   <div class="wrap">
     <header>
       <a class="brand" href="/" aria-label="Ordinary Labs home">
-        <span class="mark" aria-hidden="true">o</span>Ordinary Labs
+        <img class="brand-logo" src="/assets/ordinary-labs-symbol-colorful.png?v=20261205" alt="" width="36" height="36" aria-hidden="true">Ordinary Labs
       </a>
       <nav aria-label="Main navigation">
         <a href="/pantry-helper/">Pantry Helper</a>
